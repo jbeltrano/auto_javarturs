@@ -1,4 +1,4 @@
-package backend.models;
+package Backend.Models;
 
 public class Contractor {
     
