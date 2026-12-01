@@ -17,6 +17,7 @@ AGENTS.md
 # Binarios
 bin/
 build/
+target/
 nbproject/
 .bin/
 .build/

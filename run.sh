@@ -14,6 +14,12 @@ if ! command -v java >/dev/null 2>&1; then
     exit 1
 fi
 
+# Si existe el jar generado por Maven, úsalo
+if [[ -f "target/auto_javarturs.jar" ]]; then
+    echo "Ejecutando jar compilado con Maven..."
+    exec java -jar "target/auto_javarturs.jar"
+fi
+
 # Configura variables de entorno para GUI en Linux
 export DISPLAY="${DISPLAY:-:0}"
 
